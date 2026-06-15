@@ -1,5 +1,8 @@
 # README → Workflow Extraction Pipeline
 
+[![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-1C3C3C?style=flat-square)](readme_workflow_pipeline.ipynb)
+[![Pydantic](https://img.shields.io/badge/Validation-Pydantic%20v2-E92063?style=flat-square)](readme_workflow_pipeline.ipynb)
+
 Scrapes GitHub README files and uses LLMs (via OpenRouter/Groq) to extract structured, step-by-step setup and usage workflows from them — built with **LangChain**, **LangGraph**, and **Pydantic**.
 
 A different LLM is randomly selected from a model pool on every single repo, so the pipeline naturally load-balances across models and lets you compare extraction quality/reliability across them.
